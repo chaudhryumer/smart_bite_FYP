@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "662693281662",
+    "project_id": "my-smart-bite",
+    "storage_bucket": "my-smart-bite.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:662693281662:android:0f76da82401d0707397d2f",
+        "android_client_info": {
+          "package_name": "com.example.smart_bite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgY2-86b6qNZgd_kYrzDDeLXf9IJWo2qM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
